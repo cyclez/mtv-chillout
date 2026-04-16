@@ -1,0 +1,10 @@
+Fetched URLs: 1291
+HTML pages: 1267
+Assets: 14
+Failed fetches: 0
+Broadcast instances extracted: 5688
+Track rows extracted: 144169
+Mirror root: mirror/www.mtv-chilloutzone.com
+Manifest CSV: data/mtv_chilloutzone_manifest.csv
+Tracks CSV: data/mtv_chilloutzone_archive.csv
+Book export: data/mtv_chilloutzone_book.md

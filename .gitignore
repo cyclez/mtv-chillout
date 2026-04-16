@@ -1,0 +1,73 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+
+
+# OS / editor noise
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+TODO.md
+
+# Tooling — local only
+tooling/hermes/
+
+# Italian originals (pre-translation backups)
+it/
+
+# Local sessions and runtime
+sessions.txt
+.claude
+tmp/
+
+# Local runtime state
+.runtime/logs/
+.runtime/MiroFish/
+
+# Local databases and generated simulation artifacts
+*.db
+*.sqlite
+*.sqlite3
+
+# Thunder / model bootstrap leftovers
+*.pid
+*.log
+nohup.out
+
+# Large model / cache directories
+models/
+.cache/
+sessions
+
+# Mayor — runs, legacy, and G0DM0D3 sessions (new paths after restructure)
+mayor/legacy/
+archive/mayor-archive/
+mayor/screening/runs/
+mayor/screening/v1/runs/
+mayor/lab/G0DM0D3/
+
+# Server build artifacts
+server/**/node_modules/
+server/**/.next/
+server/**/dist/
+server/**/.turbo/
+.turbo/
+
+# https://www.mtv-chilloutzone.com/ - mirrored for historical relevance and personal reference. 
+mirror/

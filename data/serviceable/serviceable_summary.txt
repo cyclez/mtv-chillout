@@ -1,0 +1,6 @@
+Broadcast records: 5688
+Song rows: 144169
+Years covered: 1993-2025
+Distinct years: 29
+Distinct editions: 33
+Ambiguous/unparsed rows: 79
